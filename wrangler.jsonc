@@ -4,3 +4,10 @@
   "compatibility_date": "2026-10-01",
   "observability": { "enabled": true }
 }
+{
+  // ...
+  "vars": {
+    "CANVAS_BASE_URL": "https://canvas.launchpad-studio.co.za"
+  },
+  // ...
+}
