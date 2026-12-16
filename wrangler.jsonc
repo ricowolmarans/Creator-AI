@@ -2,12 +2,6 @@
   "name": "creator-ai",
   "main": "src/index.js",
   "compatibility_date": "2026-10-01",
-  "observability": { "enabled": true }
-}
-{
-  // ...
-  "vars": {
-    "CANVAS_BASE_URL": "https://canvas.launchpad-studio.co.za"
-  },
-  // ...
+  "observability": { "enabled": true },
+  "rules": [{ "type": "Text", "globs": ["**/*.md"], "fallthrough": true }]
 }

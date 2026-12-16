@@ -1,0 +1,8 @@
+# Set these as Secrets in the Cloudflare dashboard. Never commit real values.
+CANVAS_BASE_URL=https://canvas.example.com
+CANVAS_TOKEN=
+MCP_KEY=
+# CANVAS_ACCOUNT_ID=1
+# EXTRA_INSTRUCTIONS=Our school uses CAPS. Write in English and Afrikaans.
+# DISABLE_DELETE=true
+# READ_ONLY=true
